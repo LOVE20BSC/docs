@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0b0e11">
+    <title>{{ page.title | escape }}{% unless page.section == 'home' %} · {{ site.title | escape }}{% endunless %}</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/protocol.css' | relative_url }}">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">跳到正文</a>
+    <aside class="site-notice" aria-labelledby="site-notice-title">
+      <p>
+        <strong id="site-notice-title">独立开发声明</strong>
+        LOVE20BSC 是一套完全开源的去中心化社群铸币协议，由热爱币安公链生态的技术开发志愿者无偿设计与开发。
+        本协议与币安交易所及币安公链研发团队无任何关联。
+      </p>
+    </aside>
+    <header class="site-header">
+      <div class="site-bar">
+        <a class="site-name" href="{{ '/' | relative_url }}">LOVE20BSC</a>
+        <nav class="site-nav" aria-label="协议文档">
+          <a href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>首页</a>
+          <a href="{{ '/core/' | relative_url }}"{% if page.section == 'core' %} aria-current="page"{% endif %}>Core</a>
+          <a href="{{ '/extensions/action/' | relative_url }}"{% if page.section == 'action' %} aria-current="page"{% endif %}>Action</a>
+          <a href="{{ '/GLOSSARY.html' | relative_url }}"{% if page.section == 'glossary' %} aria-current="page"{% endif %}>术语表</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" class="docs-content" tabindex="-1">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <a href="#top">返回顶部 ↑</a>
+    </footer>
+  </body>
+</html>

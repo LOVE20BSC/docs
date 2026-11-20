@@ -1,10 +1,15 @@
 title: LOVE20BSC 协议
-description: BSC 版协议对外公开文档
+description: 面向社区成员的 LOVE20BSC 协议文档
 theme: jekyll-theme-hacker
 
 markdown: kramdown
 
+plugins:
+  - jekyll-relative-links
+
 exclude:
+  - AGENTS.md
+  - README.md
   - Gemfile
   - Gemfile.lock
   - node_modules
