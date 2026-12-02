@@ -26,13 +26,13 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
 
   发射者可选用不同的分发方，决定首批代币怎么分。
 
-- **[提案](core/index.md#提案) · 框架入口（Target）**
+- **[提案](core/index.md#提案) · 执行器（Proposal Executor）**
 
-  创建提案时，可以选择接入哪个框架。
+  创建提案时，为它指定 Executor。Executor 同时是提案激励的授权铸造地址。
 
-  - {: .map-action } **[Action · 首个提案框架](extensions/action/index.md)**
+  - {: .map-action } **[Action · 内置行动执行器](extensions/action/index.md)**
 
-    规定社群行动的参与、验证和激励方式。
+    Action 用三个内置 Executor 处理行动的参与、验证和激励。
 
     - [LP 行动](extensions/action/index.md#lp-行动)
     - [链群行动](extensions/action/index.md#链群行动)
@@ -40,7 +40,7 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
     - {: .map-future } 可新增行动类型
     {: .map-action-types role="list" }
 
-  - {: .map-future } 可接入其他提案框架
+  - {: .map-future } 可接入其他 Proposal Executor
   {: .map-frameworks role="list" }
 {: .map-branches role="list" }
 
