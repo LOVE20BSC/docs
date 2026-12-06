@@ -58,7 +58,7 @@ section: glossary
 | <a id="verifier"></a>验证者 | 为链群行动提交验证分数的成员身份。每项行动每轮由指定票数最高的申请当选一位验证者，平票时保留已领先的申请。 |
 | <a id="group-service"></a>链群服务 | 根据已经验证的链群行动成果，为链群 owner、验证者、Provider 和合伙人计算激励的行动。服务没有独立的加入或退出状态，角色资格由来源链群行动的按轮验证结果形成。 |
 | <a id="executor"></a>Executor | 实现某类提案业务规则的地址。不同 Executor 可以分别设计参与、验证、退出、结算和前端呈现方式，Core 不要求它们共享统一业务接口。 |
-| <a id="provider"></a>Provider | 链群行动中行动者首次归属的成员身份。若该 Provider 在同一链群也有首次归属，其归属者是上一层 Provider，从而形成逐层 Provider 关系。链群服务按提案为各层配置的比例和该层归属行动激励占比分配 Provider 激励。 |
-| <a id="recipient"></a>合伙人 | 链群 owner 指定的、按配置比例分得链群服务中 owner 份额的成员身份。 |
+| <a id="provider"></a>Provider（代币提供者） | 把参与代币存入链群行动、并划给指定成员使用的成员身份。行动者首次入群时据此建立归属：自费或使用本群群主额度归群主，使用外部额度归该 Provider。若该 Provider 在同一链群也有首次归属，其归属者是上一层 Provider，从而形成逐层 Provider 关系。链群服务按提案为各层配置的比例和该层归属行动激励占比分配 Provider 激励。 |
+| <a id="partner"></a>合伙人（Partner） | 链群 owner 指定的、按配置比例分得链群服务中 owner 份额的成员身份。 |
 | <a id="lp-action"></a>LP 行动 | 以存入指定流动性池发行的流动性凭证作为参与条件的行动。 |
 {: .terms }

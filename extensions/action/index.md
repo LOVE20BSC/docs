@@ -155,7 +155,7 @@ LP、链群行动和链群服务对应的三个内置 Executor 都必须使用 C
 
 ## 链群服务
 
-**链群服务按已经完成验证的成果，为链群 owner、验证者、[Provider](../../GLOSSARY.md#provider) 和[合伙人](../../GLOSSARY.md#recipient)计算激励。** 它复用同轮链群行动的得分和激励。
+**链群服务按已经完成验证的成果，为链群 owner、验证者、[Provider](../../GLOSSARY.md#provider) 和[合伙人](../../GLOSSARY.md#partner)计算激励。** 它复用同轮链群行动的得分和激励。
 
 ### 谁可以领取
 
