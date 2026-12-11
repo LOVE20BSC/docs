@@ -46,13 +46,22 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
 
 </div>
 
-## 你想查什么？
+## 从哪里开始？
 
-- [怎样成为成员？](core/index.md#成员身份)
-- [怎样获得治理权？](core/index.md#流动性质押与治理权)
-- [什么时候可以取回质押？](core/index.md#申请解锁)
-- [谁可以推举和投票？](core/index.md#提案)
-- [投票后何时能加入行动？](extensions/action/index.md#action-rounds)
-- [如何发射子币？](core/index.md#发射社区代币)
-- [术语是什么意思？](GLOSSARY.md)
-{: .jump-list role="list" }
+- **想了解设计。** 从[宣言与设计原则](manifesto.md)开始，再读 [Core](core/index.md) 如何组织成员身份、质押、治理和铸币激励，以及 [Action](extensions/action/index.md) 如何承接社区行动。
+- **想参与治理。** 依次了解[成员身份](core/index.md#成员身份)、[流动性质押与治理权](core/index.md#流动性质押与治理权)、[治理轮次](core/index.md#governance-rounds)、[提案与投票](core/index.md#提案)，再查看[治理激励](core/index.md#治理激励)的计算条件。
+- **想参加行动。** 先看[行动轮次](extensions/action/index.md#action-rounds)，再按类型阅读 [LP 行动](extensions/action/index.md#lp-行动)、[链群行动](extensions/action/index.md#链群行动)或[链群服务](extensions/action/index.md#链群服务)的参与、验证和激励规则。
+- **想加入社区讨论。** 了解四类托管群的发言资格、自管群的管理权限和治理封禁规则。[链上群聊](extensions/group-chat/index.md)
+- **想发起社区代币。** 阅读[发射子币](core/index.md#发射社区代币)；首币的历史分配依据见[公平发射说明](core/fair-launch.md)。
+- **遇到不熟悉的词。** 查[正式术语表](GLOSSARY.md)。
+
+以上页面说明协议规则和参与条件。实际资格、时间与金额以对应条款及网络部署参数为准。
+
+## 开发者与研究者
+
+各实现仓库维护对应合约的开发规格、接口与测试。Matt-Gov 维护跨仓领域上下文和工程约定。[机器可读公开文档索引](llms.txt)列出协议说明和开发入口。
+
+- [Core 开发规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/README.md) · [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md) · [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md)
+- [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md) · [Action 白皮书](https://github.com/LOVE20BSC/action/blob/main/docs/DESIGN_WHITEPAPER.md)
+- [跨仓领域上下文](https://github.com/LOVE20BSC/matt-gov/blob/main/CONTEXT.md) · [文档地图](https://github.com/LOVE20BSC/matt-gov/blob/main/docs/document-map.md)
+- 合约源码与接口：[Core](https://github.com/LOVE20BSC/core/tree/main/src) · [Action](https://github.com/LOVE20BSC/action/tree/main/src) · [Group Chat](https://github.com/LOVE20BSC/group-chat/tree/main/src)

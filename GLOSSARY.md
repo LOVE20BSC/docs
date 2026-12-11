@@ -10,6 +10,7 @@ section: glossary
 - [质押与治理](#质押与治理)
 - [激励与代币](#激励与代币)
 - [Action 术语](#action-术语)
+- [群聊术语](#群聊术语)
 {: .jump-list role="list" }
 
 ## Core 术语
@@ -61,4 +62,12 @@ section: glossary
 | <a id="provider"></a>Provider（代币提供者） | 把参与代币存入链群行动、并划给指定成员使用的成员身份。行动者首次入群时据此建立归属：自费或使用本群群主额度归群主，使用外部额度归该 Provider。只有已经在该链群有过首次归属的身份（或链群 owner 本人）才能成为 Provider。若该 Provider 在同一链群也有首次归属，其归属者是上一层 Provider，从而形成逐层 Provider 关系；归属一旦建立不再改变。链群服务按提案为各层配置的比例和该层归属行动激励占比分配 Provider 激励，其中每层计入量取「行动者参与量」与该层「Provider 自费参与量」中较小者，超出部分归链群 owner。链群 owner 本人的参与量永远归属自己。同一 Provider 的自费参与量可分别用于它资助的每个成员，不设总额上限。 |
 | <a id="partner"></a>合伙人（Partner） | 链群 owner 指定的、按配置比例分得链群服务中 owner 份额的成员身份。 |
 | <a id="lp-action"></a>LP 行动 | 以存入指定流动性池发行的流动性凭证作为参与条件的行动。 |
+{: .terms }
+
+## 群聊术语
+
+| 术语 | 含义 |
+| --- | --- |
+| <a id="group-chat"></a>链上群聊 | 使用成员身份发言、消息可公开读取的讨论空间。 |
+| <a id="managed-chat"></a>托管群 | 由管理合约持有链群身份，并由固定规则决定发言资格的群聊。 [托管群发言资格](extensions/group-chat/index.md#哪些身份可以发言) |
 {: .terms }

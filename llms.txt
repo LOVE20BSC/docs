@@ -1,0 +1,29 @@
+# LOVE20 协议文档
+
+> LOVE20BSC 是开源的去中心化社群铸币协议。此索引帮助语言模型和其他自动化工具发现公开协议页面。
+
+## 面向社区成员
+
+- [协议首页](https://love20bsc.github.io/docs/): 协议结构、常见阅读路径和开发者入口。
+- [宣言与十大设计原则](https://love20bsc.github.io/docs/manifesto.html): 协议设计目标与原则。
+- [Core 协议基础](https://love20bsc.github.io/docs/core/): 成员身份、质押、治理、激励和发射规则。
+- [Action 社群行动框架](https://love20bsc.github.io/docs/extensions/action/): LP 行动、链群行动和链群服务的规则。
+- [Group Chat 链上群聊](https://love20bsc.github.io/docs/extensions/group-chat/): 群聊发言、管理与治理封禁规则。
+- [首币公平发射说明](https://love20bsc.github.io/docs/core/fair-launch.html): 首币分配背景与依据。
+- [正式术语表](https://love20bsc.github.io/docs/GLOSSARY.html): 协议术语的正式定义。
+
+## 开发与分析入口
+
+- [Core 开发规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/README.md): 质押、阶段、推举、投票、激励和发射。
+- [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md): Proposal Executor 接口、参与、验证和奖励分配。
+- [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md): 群聊权限、发言、治理规则和四类托管群。
+- [Compatibility 测试规格](https://github.com/LOVE20BSC/compatibility/blob/main/SPEC.md): 外部 DEX 依赖的兼容条件与验证方法。
+- [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md): 治理设计、激励机制与信任边界。
+- [Action 白皮书](https://github.com/LOVE20BSC/action/blob/main/docs/DESIGN_WHITEPAPER.md): 行动流程、各类参与与激励设计。
+- [跨仓领域上下文](https://github.com/LOVE20BSC/matt-gov/blob/main/CONTEXT.md): 共享领域关系与系统结构。
+- [文档地图](https://github.com/LOVE20BSC/matt-gov/blob/main/docs/document-map.md): 按任务查找公开说明、白皮书、工程约定和开发文档。
+- [Core 源码与接口](https://github.com/LOVE20BSC/core/tree/main/src)
+- [Action 源码与接口](https://github.com/LOVE20BSC/action/tree/main/src)
+- [Group Chat 源码与接口](https://github.com/LOVE20BSC/group-chat/tree/main/src)
+
+协议页面说明公开规则，开发规格记录模块级预期行为，代码仓保存实现、接口与测试。分析当前协议行为时，以目标代码仓及其锁定依赖的源码为准，并用测试核对边界条件。遇到文档差异时，记录相关提交并修正文档；规划中的行为须明确标注状态。
