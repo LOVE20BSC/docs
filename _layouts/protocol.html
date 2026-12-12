@@ -5,8 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#0b0e11">
-    <title>{{ page.title | escape }}{% unless page.section == 'home' %} · {{ site.title | escape }}{% endunless %}</title>
+    {%- capture page_title -%}{{ page.title | escape }}{% unless page.section == 'home' %} · {{ site.title | escape }}{% endunless %}{%- endcapture %}
+    <title>{{ page_title }}</title>
     <meta name="description" content="{{ site.description | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:title" content="{{ page_title }}">
+    <meta property="og:description" content="{{ site.description | escape }}">
+    <!-- 分享卡是构建期静态文件，必须绝对地址；换自定义域名时改这一行 -->
+    <meta property="og:image" content="https://love20bsc.github.io/docs/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LOVE20 去中心化社群铸币协议">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="{{ '/assets/css/protocol.css' | relative_url }}">
   </head>
   <body id="top">
