@@ -5,32 +5,51 @@ layout: protocol
 
 # LOVE20BSC 首币如何公平发射
 
-完整的首币发射包含两个阶段
-- TKM公链销毁获空投份额：参与Thinkium链TKM版协议试运行，参与TKM版协议的公平发射申购、治理与行动铸币，并最终通过100天销毁活动，销毁或永久锁定协议试运行中产生的资产，获得空投份额
-- BSC公链治理首日IDO：获得空投份额的社群成员，在新版协议部署后的治理首日，完成治理的流动性质押，并同步开启新链由社群主导的去中心化IDO
-
-**从旧版 LOVE20 在 Thinkium 主网起步，到销毁活动确定 BSC 首币空投份额，历时约 447 天。** 首币的首批分配沿用社区在旧链按统一销毁规则取得的份额。
+从旧版 LOVE20 在 Thinkium 主网启动，到 BSC 首币空投份额最终确定，历时约 **447 天**。谁能领取首币、各占多少份额，取决于参与者在旧链上按统一规则销毁或永久锁定的资产，以及参与的轮次。
 {: .lead }
 
-## 旧版 LOVE20 在 Thinkium 起步
+首币的公平发射分为两个阶段：
 
-**2025 年 9 月 11 日**，旧版 LOVE20 部署到 Thinkium 主网，以去中心化的公平发射起步。持有公链原生代币TKM的人都可以按同一套规则参与，首批代币按各地址的申购额占总申购额的比例分配。[旧版主网部署记录](https://github.com/LOVE20TKM/core/commit/0e3efcc13a7b9e202033f62e4858795bf43b557e) · [旧版公平发射合约](https://github.com/LOVE20TKM/core/blob/0e3efcc13a7b9e202033f62e4858795bf43b557e/src/LOVE20Launch.sol#L239-L289)
+1. **在 Thinkium 上确定空投份额。** 社群成员参与旧版协议试运行，通过公平发射申购、治理和行动铸币获得资产，再在为期约 100 天的销毁活动中，用符合条件的资产取得空投份额。
+2. **在 BSC 上由社群启动去中心化发行（IDO）。** 按照治理首日的安排，成员领取首币后，可通过流动性质押获得治理权，同时为首币交易提供流动性。
 
-## 旧链怎样算出份额
+## 第一阶段：在 Thinkium 上确定空投份额
 
-社群在旧链上经历了近一年的治理、行动与验证。**2026 年 8 月 23 日**，销毁活动开始，参与者按规则销毁符合条件的社群代币，或永久锁定质押凭证。
+### 旧版 LOVE20 如何起步？
 
-活动开始时根据销毁活动规则，确定各代币社群和资产类别的分配权重。同一社群、同一类资产里，销毁或锁定的数量及参与轮次决定得分。每个地址按自己的得分占这一类总分的比例取得份额。[销毁活动规则](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/README.md#空投份额如何计算)
+**2025 年 9 月 11 日**，旧版 LOVE20 部署到 Thinkium 主网。凡是持有该链原生代币 TKM 的人，都可以按同一套规则参与申购。每个地址的申购额占总申购额的比例，决定了该地址在首批代币分配中的占比。
 
-## BSC 怎样沿用这些份额
+[旧版主网部署记录](https://github.com/LOVE20TKM/core/commit/0e3efcc13a7b9e202033f62e4858795bf43b557e) · [旧版公平发射合约](https://github.com/LOVE20TKM/core/blob/0e3efcc13a7b9e202033f62e4858795bf43b557e/src/LOVE20Launch.sol#L239-L289)
 
-销毁活动从第 341 轮持续到第 440 轮。Thinkium 第 **79,075,535** 个区块结束了第 440 轮，区块时间为 **2026 年 12 月 2 日 07:18:59（UTC+8）**。从这个区块起，旧链合约返回最终份额。[销毁轮次配置](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/script/network/thinkium70001_public/burn.params#L11-L12) · [结束规则](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/src/Burn.sol#L717-L720)
+### 销毁或锁定资产后，份额怎么算？
 
-BSC 主网的首币空投分配快照取自 Thinkium 第 **79,145,288** 个区块，包含 **897 个**有正份额的地址。分发合约在部署时固定这份快照的校验值（Merkle Root），领取时按它验证地址和份额。任何人都可以用已归档的旧链原始日志重新计算份额，并核对快照。[公开份额快照](https://raw.githubusercontent.com/LOVE20BSC/core/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/airdrop.json) · [旧链证据与复算规则](https://github.com/LOVE20BSC/core/blob/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/burn-history/README.md)
+经过近一年的治理、行动与验证，社群于 **2026 年 8 月 23 日** 启动销毁活动。参与者可以销毁符合条件的社群代币，也可以永久锁定质押凭证。
 
-空投可铸造首币数量按「分发合约剩余的首币 × 你的份额 ÷ 全体剩余份额」向下取整。是否开放领取以分发合约配置的开放轮次为准。[分发合约规则](https://github.com/LOVE20BSC/core/blob/main/docs/specs/10-airdrop-distributor.md)
+活动开始时，规则先确定各代币社群和各类资产的分配权重。在同一社群的同一类资产中，参与者销毁或锁定的资产数量和参与轮次共同决定得分。每个地址再按自己的得分占该类资产总得分的比例，分得该类资产对应的空投份额。
 
-## BSC去中心化社群IDO
+活动从第 341 轮持续到第 440 轮，共 100 轮。**2026 年 12 月 2 日 07:18:59（UTC+8）**，Thinkium 第 **79,075,535** 个区块标志着第 440 轮结束。从这个区块起，旧链合约返回的就是最终份额。
 
-与传统的基于中心化的组织主导的IDO不同，BSC链的IDO完全由社群主导，通过协议治理机制的引导下，将在首个治理日当天，社群持有空投铸造的首币，参与激烈的首日流动性质押博弈，以获得治理权，并同时完成首币流动性池的建立，开启首币IDO。
+[销毁活动规则](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/README.md#空投份额如何计算) · [销毁轮次配置](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/script/network/thinkium70001_public/burn.params#L11-L12) · [结束规则](https://github.com/LOVE20TKM/burn/blob/10185d56b2cabd5276e58dea27c5ea272b07a1c2/src/Burn.sol#L717-L720)
 
+## 第二阶段：在 BSC 上由社群启动 IDO
+
+### BSC 如何沿用旧链份额？
+
+BSC 主网采用的首币空投快照取自 Thinkium 第 **79,145,288** 个区块，记录了 **897 个地址**的正份额。任何人都可以根据已归档的旧链原始日志重新计算份额，核对快照。
+
+分发合约在部署时固定快照的校验值（Merkle Root）。达到部署时设定的开放轮次后，快照中的地址即可领取首币，每个地址只能领取一次。合约核验领取地址和份额后，按领取时的余额计算数量。
+
+> **可领取的首币数量 = 分发合约的首币余额 × 该地址的空投份额 ÷ 所有尚未领取的空投份额之和**
+{: .rule }
+
+结果按首币的最小单位向下取整。取整留下的零头保留在合约余额中，随下一次领取继续分配。
+
+[公开份额快照](https://raw.githubusercontent.com/LOVE20BSC/core/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/airdrop.json) · [旧链证据与复算规则](https://github.com/LOVE20BSC/core/blob/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/burn-history/README.md) · [分发合约规则](https://github.com/LOVE20BSC/core/blob/main/docs/specs/10-airdrop-distributor.md)
+
+### 治理首日，社群如何启动 IDO？
+
+协议在部署首币时就会创建或复用首币与父代币的交易对。**交易对已经存在，并不意味着池中已有流动性。**
+
+治理首日，已领取首币的成员可以自行决定投入多少首币和父代币，以及承诺多长的解锁期。协议把两种代币存入流动性池，将所得份额记在成员身份名下，并据此计算[治理权](index.md#流动性质押与治理权)。
+
+这就是 LOVE20BSC 由社群主导的 IDO：成员为取得治理权而参与流动性质押，这些质押也为首币交易提供了初始流动性。
