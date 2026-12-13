@@ -1,6 +1,7 @@
 ---
 title: LOVE20 协议哲学
 layout: protocol
+section: about
 ---
 
 # LOVE20 协议哲学

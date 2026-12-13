@@ -1,6 +1,7 @@
 ---
 title: LOVE20 第一次社群实践
 layout: protocol
+section: about
 ---
 
 # LOVE20 第一次社群实践

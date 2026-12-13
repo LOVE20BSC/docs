@@ -1,6 +1,7 @@
 ---
 title: LOVE20 宣言与十二项设计原则
 layout: protocol
+section: about
 ---
 
 # LOVE20 宣言与十二项设计原则
