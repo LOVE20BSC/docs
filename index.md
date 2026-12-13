@@ -11,7 +11,9 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
 
 成员通过流动性质押获得治理权，用它来推举提案和投票。协议按每轮投票结果计算各提案的铸币激励。质押份额相同时，承诺的解锁期越长，治理权越大。
 
-[为什么要做这个协议？读《LOVE20 宣言与十大设计原则》](manifesto.md)
+[为什么要做这个协议？读《LOVE20 宣言与十二项设计原则》](manifesto.md)
+
+从协议思想到历史实践：[LOVE20 协议哲学](protocol-philosophy.md) · [LOVE20 第一次社群实践](history/first-community-practice.md)
 
 ## 协议结构
 {: id="core-和-action" }
@@ -48,7 +50,8 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
 
 ## 从哪里开始？
 
-- **想了解设计。** 从[宣言与设计原则](manifesto.md)开始，再读 [Core](core/index.md) 如何组织成员身份、质押、治理和铸币激励，以及 [Action](extensions/action/index.md) 如何承接社区行动。
+- **想了解设计。** 从[宣言与十二项设计原则](manifesto.md)开始，再读[协议哲学](protocol-philosophy.md)了解社群、信任与演化的思想脉络。
+- **想了解协议如何演化。** 阅读[Thinkium 第一次社群实践](history/first-community-practice.md)，了解历史经验如何推动机制探索与协议重构；当前规则仍以 Core、Action 等规则页为准。
 - **想参与治理。** 依次了解[成员身份](core/index.md#成员身份)、[流动性质押与治理权](core/index.md#流动性质押与治理权)、[治理轮次](core/index.md#governance-rounds)、[提案与投票](core/index.md#提案)，再查看[治理激励](core/index.md#治理激励)的计算条件。
 - **想参加行动。** 先看[行动轮次](extensions/action/index.md#action-rounds)，再按类型阅读 [LP 行动](extensions/action/index.md#lp-行动)、[链群行动](extensions/action/index.md#链群行动)或[链群服务](extensions/action/index.md#链群服务)的参与、验证和激励规则。
 - **想加入社区讨论。** 了解四类托管群的发言资格、自管群的管理权限和治理封禁规则。[链上群聊](extensions/group-chat/index.md)
