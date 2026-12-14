@@ -164,7 +164,7 @@ NFT 可以转让。现有的质押、未领取的治理激励和未用的发射�
 
 发射成功时，协议创建并登记子币，将首批代币交给指定的分发方，并扣除 1 次可用发射次数。发射失败时，原有次数保留。
 
-如果选用协议提供的空投分发合约（`AirdropDistributor`），发射时必须选择 `Callback` 模式并提供份额快照的校验值和领取延迟。漏选回调时，首批代币到账后无法领取。[空投分发接入规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/10-airdrop-distributor.md)
+如果选用协议提供的空投分发合约（`AirdropDistributor`），发射时必须选择 `Callback` 模式并提供份额快照的校验值和领取延迟。漏选回调时，首批代币到账后无法领取。[空投分发接入规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/09-airdrop-distributor.md)
 
 可用次数随身份 NFT 转移。身份 NFT 的当前持有人也可以把可用次数转给其他成员身份，转过去的次数仍记在同一个父代币社区。
 
