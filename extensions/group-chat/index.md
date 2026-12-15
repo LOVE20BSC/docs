@@ -20,7 +20,7 @@ section: group-chat
 | 链群行动主群 | 该身份当前参加该行动，或在网络规定的近期治理轮内投票支持过该行动。 |
 | 链群行动治理群 | 该身份在网络规定的近期治理轮内投票支持过该行动。 |
 
-例如，只使用资助额度的成员也可以凭实际参与进入行动主群。要在行动治理群发言，仍须满足近期投票条件。投票窗口从当前治理轮往前计算，轮数由部署参数决定。参见[链群行动](../action/index.md#链群行动)和[群聊资格规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/05-chat-types.md)。
+例如，只使用资助额度的成员也可以凭实际参与进入行动主群。要在行动治理群发言，仍须满足近期投票条件。投票窗口从当前治理轮往前计算，轮数由部署参数决定。参见[链群行动](../action/group-action.md)和[群聊资格规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/05-chat-types.md)。
 
 ## 谁可以管理群聊
 

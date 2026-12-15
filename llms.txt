@@ -18,11 +18,11 @@
 ## 开发与分析入口
 
 - [Core 开发规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/README.md): 质押、阶段、推举、投票、激励和发射。
-- [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md): Proposal Executor 接口、参与、验证和奖励分配。
+- [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md): Proposal Executor 接口、参与、验证和激励分配。
 - [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md): 群聊权限、发言、治理规则和四类托管群。
 - [Compatibility 测试规格](https://github.com/LOVE20BSC/compatibility/blob/main/SPEC.md): 外部 DEX 依赖的兼容条件与验证方法。
 - [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md): 治理设计、激励机制与信任边界。
-- [Action 白皮书](https://github.com/LOVE20BSC/action/blob/main/docs/DESIGN_WHITEPAPER.md): 行动流程、各类参与与激励设计。
+- [开发新行动](https://github.com/LOVE20BSC/action/blob/main/docs/developing-an-action.md)
 - [跨仓领域上下文](https://github.com/LOVE20BSC/matt-gov/blob/main/CONTEXT.md): 共享领域关系与系统结构。
 - [文档地图](https://github.com/LOVE20BSC/matt-gov/blob/main/docs/document-map.md): 按任务查找公开说明、白皮书、工程约定和开发文档。
 - [Core 源码与接口](https://github.com/LOVE20BSC/core/tree/main/src)
