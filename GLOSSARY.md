@@ -63,9 +63,11 @@ section: glossary
 | <a id="verifier-candidate"></a>验证者候选人 | 已加入某项链群行动的验证者候选人列表、参与该行动验证者选举的成员身份。 |
 | <a id="verifier"></a>公共验证者 | 每项链群行动按轮从验证者候选人中选出的成员身份。负责向合约提交该轮所有参与成员的原始得分。 |
 | <a id="group-service"></a>链群服务 | 根据同轮链群行动登记的贡献、服务提案配置和分账规则，为公共验证者、链群主、代币提供者和合伙人计算激励的行动。 |
+| <a id="proposal-community"></a>提案社区 | 创建链群服务提案的社区。该提案的链群服务激励以提案社区的代币铸造。[链群服务](extensions/action/group-service.md) |
+| <a id="action-community"></a>行动社区 | 链群服务在创建时选定的社区。服务读取它在当轮链群行动中登记的贡献来计算激励；行动社区可以是提案社区本身，也可以是提案社区的直接子币社区。[链群服务](extensions/action/group-service.md) |
 | <a id="executor"></a>Executor | 实现某类提案业务规则的地址。不同 Executor 可以分别设计参与、验证、退出、结算和前端呈现方式，Core 不要求它们共享统一业务接口。 |
 | <a id="provider"></a>代币提供者（Provider） | 在链群行动中存入参与代币、为指定成员提供额度的成员身份。成员在该链群已有归属后，从未加入该链群的身份也可提供额度。后续资助不改变首次归属。[链群行动](extensions/action/group-action.md) · [链群服务](extensions/action/group-service.md) |
-| <a id="partner"></a>合伙人（Partner） | 由链群主指定，按来源行动的分账比例分享链群主服务激励的成员身份。 |
+| <a id="partner"></a>合伙人（Partner） | 由链群主指定，按链群行动的分账比例分享链群主服务激励的成员身份。 |
 | <a id="lp-action"></a>LP 行动 | 以存入指定流动性池发行的流动性凭证作为参与条件的行动。 |
 {: .terms }
 
