@@ -53,7 +53,7 @@ LOVE20 是一个开源的去中心化社群铸币协议，**让铸币权回归�
 - **想认识 LOVE20。** 从[认识 LOVE20](about.md)进入思想、原则和历史实践的阅读路径。
 - **想参与治理。** 依次了解[成员身份](core/index.md#成员身份)、[流动性质押与治理权](core/index.md#流动性质押与治理权)、[治理轮次](core/index.md#阶段与轮次)、[提案与投票](core/proposal.md)，再查看[治理激励](core/index.md#治理激励)的计算条件。
 - **想参加行动。** 先看[加入与结算时间](extensions/action/index.md)，再按类型阅读 [LP 行动](extensions/action/lp-action.md)、[链群行动](extensions/action/group-action.md)或[链群服务](extensions/action/group-service.md)的参与、验证和激励规则。
-- **想加入社区讨论。** 了解四类托管群的发言资格、自管群的管理权限和治理封禁规则。[链上群聊](extensions/group-chat/index.md)
+- **想加入社区讨论。** 了解四类去中心化自治群聊的发言资格、自管群的管理权限和治理禁言规则。[链上群聊](extensions/group-chat/index.md)
 - **想发起社区代币。** 阅读[发射子币](core/index.md#如何发射子币)；首币的历史分配依据见[公平发射说明](core/fair-launch.md)。
 - **遇到不熟悉的词。** 查[正式术语表](GLOSSARY.md)。
 

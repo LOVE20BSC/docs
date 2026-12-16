@@ -76,5 +76,5 @@ section: glossary
 | 术语 | 含义 |
 | --- | --- |
 | <a id="group-chat"></a>链上群聊 | 使用成员身份发言、消息可公开读取的讨论空间。 |
-| <a id="managed-chat"></a>托管群 | 由管理合约持有链群身份，并由固定规则决定发言资格的群聊。 [托管群发言资格](extensions/group-chat/index.md#哪些身份可以发言) |
+| <a id="managed-chat"></a>去中心化自治群聊 | 由管理合约持有群聊身份，按固定链上规则管理发言资格，配置治理禁言来源后由成员投票决定禁言，没有个人控制的群主或人工任命的管理员。 [自治群聊发言资格](extensions/group-chat/index.md#哪些身份可以发言) |
 {: .terms }

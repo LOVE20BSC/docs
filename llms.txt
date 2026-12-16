@@ -11,7 +11,7 @@
 - [LOVE20 第一次社群实践](https://love20bsc.github.io/docs/history/first-community-practice.html): Thinkium 上的历史实践、机制演化与迁移背景。
 - [Core 协议基础](https://love20bsc.github.io/docs/core/): 成员身份、质押、治理、激励和发射规则。
 - [Action 社群行动框架](https://love20bsc.github.io/docs/extensions/action/): LP 行动、链群行动和链群服务的规则。
-- [Group Chat 链上群聊](https://love20bsc.github.io/docs/extensions/group-chat/): 群聊发言、管理与治理封禁规则。
+- [Group Chat 链上群聊](https://love20bsc.github.io/docs/extensions/group-chat/): 群聊发言、管理与治理禁言规则。
 - [首币公平发射说明](https://love20bsc.github.io/docs/core/fair-launch.html): 首币分配背景与依据。
 - [正式术语表](https://love20bsc.github.io/docs/GLOSSARY.html): 协议术语的正式定义。
 
@@ -19,7 +19,7 @@
 
 - [Core 开发规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/README.md): 质押、阶段、推举、投票、激励和发射。
 - [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md): Proposal Executor 接口、参与、验证和激励分配。
-- [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md): 群聊权限、发言、治理规则和四类托管群。
+- [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md): 群聊权限、发言、治理规则和四类自治群聊。
 - [Compatibility 测试规格](https://github.com/LOVE20BSC/compatibility/blob/main/SPEC.md): 外部 DEX 依赖的兼容条件与验证方法。
 - [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md): 治理设计、激励机制与信任边界。
 - [开发新行动](https://github.com/LOVE20BSC/action/blob/main/docs/developing-an-action.md)
