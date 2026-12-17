@@ -34,6 +34,6 @@ section: group-chat
 
 结算时，支持禁言的权重之和须严格超过反对禁言的权重之和乘以部署时设定的倍率，同时须达到当前社区总治理权的一定比例。社区总治理权为零时，重新结算不会产生禁言。
 
-轮次或治理权变化时，已有投票和名单不会自动更新。任何人都可以刷新已有投票并触发重新结算。如果该票的当前权重已降为零，刷新会移除这张票。一次刷新只更新指定的一票，其他人的票保留原有权重。[治理禁言规则](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/05-gov-voted-ban-source.md)
+轮次或治理权变化时，已有投票和名单不会自动更新。任何人都可以刷新已有投票并触发重新结算，一次可以刷新同一目标下的多张票。如果该票的当前权重已降为零，刷新会移除这张票。刷新只更新指定的票，其他人的票保持原有权重。[治理禁言规则](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/05-gov-voted-ban-source.md)
 
 集成接口、发言校验与查询从[Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md)进入。
