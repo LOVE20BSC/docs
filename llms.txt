@@ -4,13 +4,17 @@
 
 ## 面向社区成员
 
-- [协议首页](https://love20bsc.github.io/docs/): 协议结构、常见阅读路径和开发者入口。
-- [认识 LOVE20](https://love20bsc.github.io/docs/about.html): 思想与原则、历史实践、当前规则及独立核验入口。
+- [协议首页](https://love20bsc.github.io/docs/): 入门导读、参与规则、设计与实践、开发与核验入口。
+- [认识 LOVE20](https://love20bsc.github.io/docs/about.html): 从一次步行行动理解社群铸币、流动性质押、治理与社群演化。
 - [宣言与十二项设计原则](https://love20bsc.github.io/docs/manifesto.html): 协议设计目标与十二项原则。
 - [LOVE20 协议哲学](https://love20bsc.github.io/docs/protocol-philosophy.html): 社群、信任、权力博弈与协议演化的思想阐述。
 - [LOVE20 第一次社群实践](https://love20bsc.github.io/docs/history/first-community-practice.html): Thinkium 上的历史实践、机制演化与迁移背景。
 - [Core 协议基础](https://love20bsc.github.io/docs/core/): 成员身份、质押、治理、激励和发射规则。
-- [Action 社群行动框架](https://love20bsc.github.io/docs/extensions/action/): LP 行动、链群行动和链群服务的规则。
+- [Core 提案](https://love20bsc.github.io/docs/core/proposal.html): 创建、推举、投票和激励门槛。
+- [Action 社群行动框架](https://love20bsc.github.io/docs/extensions/action/): 三种内置行动的加入、验证和结算时间。
+- [LP 行动](https://love20bsc.github.io/docs/extensions/action/lp-action.html): 流动性凭证的存入、撤回与激励计算。
+- [链群行动](https://love20bsc.github.io/docs/extensions/action/group-action.html): 加入链群、代币资助、公共验证和激励计算。
+- [链群服务](https://love20bsc.github.io/docs/extensions/action/group-service.html): 公共验证者、链群主、代币提供者和合伙人的激励分配。
 - [Group Chat 链上群聊](https://love20bsc.github.io/docs/extensions/group-chat/): 群聊发言、管理与治理禁言规则。
 - [首币公平发射说明](https://love20bsc.github.io/docs/core/fair-launch.html): 首币分配背景与依据。
 - [正式术语表](https://love20bsc.github.io/docs/GLOSSARY.html): 协议术语的正式定义。
@@ -23,8 +27,6 @@
 - [Compatibility 测试规格](https://github.com/LOVE20BSC/compatibility/blob/main/SPEC.md): 外部 DEX 依赖的兼容条件与验证方法。
 - [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md): 治理设计、激励机制与信任边界。
 - [开发新行动](https://github.com/LOVE20BSC/action/blob/main/docs/developing-an-action.md)
-- [跨仓领域上下文](https://github.com/LOVE20BSC/matt-gov/blob/main/CONTEXT.md): 共享领域关系与系统结构。
-- [文档地图](https://github.com/LOVE20BSC/matt-gov/blob/main/docs/document-map.md): 按任务查找公开说明、白皮书、工程约定和开发文档。
 - [Core 源码与接口](https://github.com/LOVE20BSC/core/tree/main/src)
 - [Action 源码与接口](https://github.com/LOVE20BSC/action/tree/main/src)
 - [Group Chat 源码与接口](https://github.com/LOVE20BSC/group-chat/tree/main/src)
