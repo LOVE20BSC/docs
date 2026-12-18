@@ -62,6 +62,7 @@ section: glossary
 | <a id="action"></a>行动 | 采用行动执行器组织参与、计算激励的提案。推举和投票遵循 Core 规则。 |
 | <a id="group"></a>链群 | 成员协作的链上社群，由一个成员身份 NFT 代表。 |
 | <a id="group-owner"></a>链群主 | 代表链群的成员身份。该身份 NFT 的当前持有人可以管理链群。 |
+| <a id="group-member-relation"></a>链群成员关系 | 记录成员在指定链群中的直接上游，即与该成员相连的上一层身份，链群主为根。链群行动在普通成员首次加入时建立该关系，此后退出、更换代币提供者或转让身份均不改变它。[链群行动](extensions/action/group-action.md) |
 | <a id="group-action"></a>链群行动 | 成员通过链群参与，由当轮公共验证者按行动规则核对参与情况、提交原始得分的行动。 |
 | <a id="verifier-candidate"></a>验证者候选人 | 已加入某项链群行动的验证者候选人列表、参与该行动验证者选举的成员身份。 |
 | <a id="verifier"></a>公共验证者 | 每项链群行动按轮从验证者候选人中选出的成员身份。负责向合约提交该轮所有参与成员的原始得分。 |
@@ -69,7 +70,7 @@ section: glossary
 | <a id="proposal-community"></a>提案社区 | 创建链群服务提案的社区。该提案的链群服务激励以提案社区的代币铸造。[链群服务](extensions/action/group-service.md) |
 | <a id="action-community"></a>行动社区 | 链群服务在创建时选定的社区。服务读取它在当轮链群行动中登记的贡献来计算激励；行动社区可以是提案社区本身，也可以是提案社区的直接子币社区。[链群服务](extensions/action/group-service.md) |
 | <a id="executor"></a>行动执行器 | 用于行动提案的执行器合约。它规定成员如何参与、贡献怎样计算，并按规则向成员分配行动激励。 |
-| <a id="provider"></a>代币提供者（Provider） | 在链群行动中存入参与代币、为指定成员提供额度的成员身份。成员在该链群已有归属后，从未加入该链群的身份也可提供额度。后续资助不改变首次归属。[链群行动](extensions/action/group-action.md) · [链群服务](extensions/action/group-service.md) |
+| <a id="provider"></a>代币提供者（Provider） | 在链群行动中存入参与代币、为指定成员提供额度的成员身份。受资助成员在该链群已有成员关系后，从未加入该链群的身份也可提供额度。后续资助不改变成员关系。[链群行动](extensions/action/group-action.md) · [链群服务](extensions/action/group-service.md) |
 | <a id="partner"></a>合伙人（Partner） | 由链群主指定，按链群行动的分账比例分享链群主服务激励的成员身份。 |
 | <a id="lp-action"></a>LP 行动 | 以存入指定流动性池发行的流动性凭证作为参与条件的行动。 |
 {: .terms }
