@@ -1,4 +1,5 @@
 .account
 /_site/
+/_tools/node_modules/
 .sass-cache/
 .jekyll-cache/

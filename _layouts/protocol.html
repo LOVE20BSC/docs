@@ -18,7 +18,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="LOVE20 去中心化社群铸币协议">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="{{ '/assets/css/protocol.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="/docs/assets/css/protocol.css?v={{ site.time | date: '%s' }}">
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">跳到正文</a>
@@ -31,20 +31,35 @@
     </aside>
     <header class="site-header">
       <div class="site-bar">
-        <a class="site-name" href="{{ '/' | relative_url }}">LOVE20</a>
+        <a class="site-name" href="/docs/">LOVE20</a>
         <nav class="site-nav" aria-label="协议文档">
-          <a href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>首页</a>
-          <a href="{{ '/core/' | relative_url }}"{% if page.section == 'core' %} aria-current="page"{% endif %}>Core</a>
-          <a href="{{ '/extensions/action/' | relative_url }}"{% if page.section == 'action' %} aria-current="page"{% endif %}>Action</a>
-          <a href="{{ '/extensions/group-chat/' | relative_url }}"{% if page.section == 'group-chat' %} aria-current="page"{% endif %}>群聊</a>
-          <a href="{{ '/GLOSSARY.html' | relative_url }}"{% if page.section == 'glossary' %} aria-current="page"{% endif %}>术语表</a>
+          <a href="/docs/"{% if page.section == 'home' %} aria-current="page"{% endif %}>首页</a>
+          <a href="/docs/core/"{% if page.section == 'core' %} aria-current="page"{% endif %}>协议基础</a>
+          <a href="/docs/extensions/action/"{% if page.section == 'action' %} aria-current="page"{% endif %}>社群行动</a>
+          <a href="/docs/extensions/group-chat/"{% if page.section == 'group-chat' %} aria-current="page"{% endif %}>链上群聊</a>
+          <a href="/docs/GLOSSARY.html"{% if page.section == 'glossary' %} aria-current="page"{% endif %}>术语表</a>
+          <a href="/docs/#开发者与研究者"{% if page.section == 'develop' %} aria-current="location"{% endif %}>开发文档</a>
         </nav>
       </div>
     </header>
-    <main id="main-content" class="docs-content" tabindex="-1">
-      {{ content }}
+    <main id="main-content" class="docs-content{% if page.section == 'develop' %} development{% endif %}" tabindex="-1">
+      {% if page.section == 'develop' %}
+        <nav class="breadcrumbs" aria-label="阅读路径">
+          <a href="/docs/#开发者与研究者">开发文档</a>
+          {% if page.url == '/' %}
+            <span aria-current="page">{{ page.label | escape }}</span>
+          {% else %}
+            <a href="/{{ page.repo }}/">{{ page.label | escape }}</a>
+            {% if page.url contains '/specs/' and page.url contains '.html' %}
+              <a href="/{{ page.repo }}/specs/">规格目录</a>
+            {% endif %}
+          {% endif %}
+        </nav>
+      {% endif %}
+      {{ content | replace: 'href="https://love20bsc.github.io/', 'href="/' }}
     </main>
     <footer class="site-footer">
+      {% if page.source %}<a href="{{ page.source | escape }}">在 GitHub 查看原文</a>{% endif %}
       <a href="#top">返回顶部 ↑</a>
     </footer>
   </body>

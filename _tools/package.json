@@ -1,0 +1,8 @@
+{
+  "name": "love20-docs-tools",
+  "private": true,
+  "dependencies": {
+    "beautiful-mermaid": "1.1.3",
+    "markdown-it": "14.1.1"
+  }
+}

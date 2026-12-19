@@ -1,0 +1,33 @@
+name: Build LOVE20 contract documentation
+description: Render the current contract repository with the shared protocol layout and check local links.
+runs:
+  using: composite
+  steps:
+    - name: Reject committed private configuration
+      shell: bash
+      run: |
+        if [ -n "$(git ls-files -- '.account' '**/.account')" ]; then
+          echo "::error::.account must not be tracked by Git"
+          exit 1
+        fi
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+    - name: Prepare developer pages
+      shell: bash
+      run: |
+        npm ci --prefix "$GITHUB_ACTION_PATH" --ignore-scripts --no-audit --no-fund
+        node "$GITHUB_ACTION_PATH/build-reference.mjs" "${GITHUB_REPOSITORY#*/}" pages-source
+    - uses: actions/jekyll-build-pages@v1
+      with:
+        source: ./pages-source
+        destination: ./pages-output
+    - name: Package committed files and check documentation links
+      shell: bash
+      run: |
+        mkdir _site
+        git archive HEAD | tar -x -C _site
+        find _site -type l -delete
+        touch _site/.nojekyll
+        cp -R pages-output/. _site/
+        python3 "$GITHUB_ACTION_PATH/check-links.py" _site "/${GITHUB_REPOSITORY#*/}/"
