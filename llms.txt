@@ -21,12 +21,14 @@
 
 ## 开发与分析入口
 
-- [Core 开发规格](https://github.com/LOVE20BSC/core/blob/main/docs/specs/README.md): 质押、阶段、推举、投票、激励和发射。
-- [Action 开发规格](https://github.com/LOVE20BSC/action/blob/main/docs/specs/README.md): Proposal Executor 接口、参与、验证和激励分配。
-- [Group Chat 开发规格](https://github.com/LOVE20BSC/group-chat/blob/main/docs/specs/README.md): 群聊权限、发言、治理规则和四类自治群聊。
-- [Compatibility 测试规格](https://github.com/LOVE20BSC/compatibility/blob/main/SPEC.md): 外部 DEX 依赖的兼容条件与验证方法。
-- [Core 设计白皮书](https://github.com/LOVE20BSC/core/blob/main/docs/whitepaper-core.md): 治理设计、激励机制与信任边界。
-- [开发新行动](https://github.com/LOVE20BSC/action/blob/main/docs/developing-an-action.md)
+- [Core 开发入门](https://love20bsc.github.io/core/) · [部署指南](https://love20bsc.github.io/core/deploy/)
+- [Action 开发入门](https://love20bsc.github.io/action/) · [部署指南](https://love20bsc.github.io/action/deploy/)
+- [Group Chat 开发入门](https://love20bsc.github.io/group-chat/) · [部署指南](https://love20bsc.github.io/group-chat/deploy/)
+- [Core 开发规格](https://love20bsc.github.io/core/specs/): 质押、阶段、推举、投票、激励和发射。
+- [Action 开发规格](https://love20bsc.github.io/action/specs/): Proposal Executor 接口、参与、验证和激励分配。
+- [Group Chat 开发规格](https://love20bsc.github.io/group-chat/specs/): 群聊权限、发言、治理规则和四类自治群聊。
+- [Core 设计白皮书](https://love20bsc.github.io/core/whitepaper-core.html): 治理设计、激励机制与信任边界。
+- [开发新行动](https://love20bsc.github.io/action/developing-an-action.html)
 - [Core 源码与接口](https://github.com/LOVE20BSC/core/tree/main/src)
 - [Action 源码与接口](https://github.com/LOVE20BSC/action/tree/main/src)
 - [Group Chat 源码与接口](https://github.com/LOVE20BSC/group-chat/tree/main/src)

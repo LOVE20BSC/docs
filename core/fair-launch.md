@@ -44,7 +44,7 @@ BSC 主网采用的首币空投快照取自 Thinkium 第 **79,145,288** 个区�
 
 结果按首币的最小单位向下取整。取整留下的零头保留在合约余额中，随下一次领取继续分配。
 
-[公开份额快照](https://raw.githubusercontent.com/LOVE20BSC/core/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/airdrop.json) · [旧链证据与复算规则](https://github.com/LOVE20BSC/core/blob/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/burn-history/README.md) · [分发合约规则](https://github.com/LOVE20BSC/core/blob/main/docs/specs/09-airdrop-distributor.md)
+[公开份额快照](https://raw.githubusercontent.com/LOVE20BSC/core/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/airdrop.json) · [旧链证据与复算规则](https://github.com/LOVE20BSC/core/blob/d34c0e8f730db0bd0b1928fea1d5c965eb9c1ccc/script/network/bsc56_public/burn-history/README.md) · [分发合约规则](https://love20bsc.github.io/core/specs/09-airdrop-distributor.html)
 
 ### 治理首日，社群如何启动 IDO？
 

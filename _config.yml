@@ -1,6 +1,6 @@
 title: LOVE20 协议
-description: 面向社区成员的 LOVE20 协议文档
-theme: jekyll-theme-hacker
+description: LOVE20 去中心化社群铸币协议的参与规则、设计与开发文档
+baseurl: /docs
 
 markdown: kramdown
 
