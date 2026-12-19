@@ -4,7 +4,7 @@
 
 - [协议首页](https://love20bsc.github.io/docs/) · [认识 LOVE20](https://love20bsc.github.io/docs/about.html) · [术语表](https://love20bsc.github.io/docs/GLOSSARY.html)
 - [Core 协议基础](https://love20bsc.github.io/docs/core/) · [Action 社群行动](https://love20bsc.github.io/docs/extensions/action/) · [链上群聊](https://love20bsc.github.io/docs/extensions/group-chat/)
-- [开发者与研究者](https://love20bsc.github.io/docs/#开发者与研究者) · [机器可读索引](https://love20bsc.github.io/docs/llms.txt) · [文档维护指引](AGENTS.md)
+- [开发与核验](https://love20bsc.github.io/docs/#开发者与研究者) · [机器可读索引](https://love20bsc.github.io/docs/llms.txt) · [文档维护指引](AGENTS.md)
 
 ## 构建与核对
 

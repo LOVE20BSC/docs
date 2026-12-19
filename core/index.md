@@ -112,7 +112,7 @@ Core 规定所有扩展共用的规则。从成员身份开始，通过流动性
 
 ## 提案
 
-成员通过提案向社区提出铸币激励事项。创建提案时须指定执行器。新提案会立即推举，已有提案可在后续轮次再次推举。推举资格、每轮名额和执行模式见 [Core 提案](proposal.md)。
+成员通过提案向社区提出铸币激励事项。创建提案时须[指定执行器](#core-和-action)。新提案会立即推举，已有提案可在后续轮次再次推举。推举资格、每轮名额和执行模式见 [Core 提案](proposal.md)。
 
 ## 投票
 
@@ -170,7 +170,7 @@ Core 规定所有扩展共用的规则。从成员身份开始，通过流动性
 
 1. **确定父币。** 用哪个社区的发射次数，那个社区的代币就是子币的父币。发射后不能更换父币。
 2. **确定子币符号。** 符号须符合该网络的长度和字符规则，登记后的符号须唯一。
-3. **选分发方。** 由指定的分发方（Distributor）接收首批代币，按你选的分发方式处理。
+3. **[选分发方](#core-和-action)。** 由指定的分发方（Distributor）接收首批代币，按你选的分发方式处理。
 
 发射成功时，协议创建并登记子币，将首批代币交给指定的分发方，并扣除 1 次可用发射次数。发射失败时，原有次数保留。
 
@@ -195,3 +195,38 @@ Core 规定所有扩展共用的规则。从成员身份开始，通过流动性
 </details>
 
 首币的首批分配详见 [LOVE20BSC 首币如何公平发射](fair-launch.md)。
+
+## 首批代币和提案激励分别由谁分配
+{: id="core-和-action" }
+
+<div class="protocol-map" markdown="1">
+
+**Core · 协议基础**
+成员身份、阶段、质押、治理和代币规则
+{: .map-root }
+
+- **发射子币时，选择分发方**
+
+  分发方接收首批代币，再按发射者选定的方式分配。
+
+  - 选用[空投分发合约](https://love20bsc.github.io/core/specs/09-airdrop-distributor.html)时，快照中的地址按各自的份额领取代币。
+  - {: .map-future } 社群也可以设计自己的分发方式。
+  {: .map-details role="list" }
+
+- **创建提案时，指定执行器**
+
+  轮次结束后，达标[提案](proposal.md)的执行器可以铸造提案激励。行动执行器再按各自的规则分配激励。
+
+  - **[Action · 社群行动框架](../extensions/action/index.md)**
+
+    - [LP 行动](../extensions/action/lp-action.md)
+    - [链群行动](../extensions/action/group-action.md)
+    - [链群服务](../extensions/action/group-service.md)
+    - {: .map-future } [开发新行动](https://love20bsc.github.io/action/developing-an-action.html)
+    {: .map-action-types role="list" }
+
+  - {: .map-future } 社群也可以为其他类型的提案开发执行器。
+  {: .map-details role="list" }
+{: .map-branches role="list" }
+
+</div>
