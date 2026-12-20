@@ -13,7 +13,7 @@ LOVE20 是开源的去中心化社群铸币协议，**让铸币权回归社群�
 
 志同道合的人可以因一项行动走到一起，逐渐形成新的社群。随着共识加深，他们也可以拥有自己的代币，自主治理，继续孵化更多社群。
 
-**[认识 LOVE20](about.md)**　**[阅读宣言](manifesto.md)**
+**[认识 LOVE20](about.md)**　**[宣言](manifesto.md)**
 
 ## 参与社群
 {: id="从哪里开始" }
@@ -29,14 +29,17 @@ LOVE20 是开源的去中心化社群铸币协议，**让铸币权回归社群�
 ## 理解协议
 {: id="设计与实践" }
 
-- [宣言与十二项设计原则](manifesto.md)　为什么铸币权应当属于社群？
+- [引言：铸币权，究竟掌握在谁手中？](introduction.md)　从比特币到社群铸币的探索。
+- [宣言](manifesto.md)　为什么铸币权应当属于社群？
+- [从铸币权到组织能力](vision.md)　参与者如何成长为治理者和组织者？
 - [协议哲学](protocol-philosophy.md)　如何理解去中心化？社群如何自主选择和改变协议？
-- [Core 设计白皮书](https://love20bsc.github.io/core/whitepaper-core.html)　流动性、治理和子币发射如何共同支持社群自治？
+- [设计原则](design-principles.md)　协议应当创造哪些条件，哪些选择应当留给社群？
+- [Core 设计白皮书：让治理参与形成新的社群](https://love20bsc.github.io/core/whitepaper-core.html)　流动性、治理和子币发射如何共同支持社群自治？
 
 ## 社群实践
 
-- [第一次社群实践](history/first-community-practice.md)　在 Thinkium 上，行动者如何成长为治理者，新的社群又是怎样诞生的？
-- [LOVE20BSC 首币公平发射](core/fair-launch.md)　如何根据旧链上的销毁和永久锁定记录确定首币的空投份额？
+- [LOVE20 第一次社群实践](history/first-community-practice.md)　在 Thinkium 上，行动者如何成长为治理者，新的社群又是怎样诞生的？
+- [LOVE20BSC 首币如何公平发射](core/fair-launch.md)　如何根据旧链上的销毁和永久锁定记录确定首币的空投份额？
 
 ## 开发与核验
 {: id="开发者与研究者" }
