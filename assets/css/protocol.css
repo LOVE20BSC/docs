@@ -381,6 +381,57 @@ li + li {
   background: transparent;
 }
 
+.stake-paths {
+  margin-bottom: 1rem;
+}
+
+.stake-paths .map-root {
+  margin-bottom: 0;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+
+.stake-paths .map-branches {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stake-paths .map-branches::before {
+  inset-inline: calc((100% - 2 * var(--branch-gap)) / 6);
+}
+
+.stake-paths .map-branches > li > p:nth-child(2) {
+  font-weight: 650;
+  text-align: center;
+}
+
+.reward-flow {
+  margin-block: 1.25rem;
+}
+
+.reward-flow .map-details > li {
+  padding: 0.45rem 0.65rem;
+  background: var(--panel);
+  border-radius: 4px;
+}
+
+.reward-flow .map-details > li::before {
+  top: 1.2em;
+  width: 0.95rem;
+}
+
+.reward-flow .map-details strong {
+  display: block;
+  color: var(--ink);
+}
+
+.reward-flow .mint-share strong {
+  color: var(--accent);
+}
+
+.reward-flow .burn-share strong {
+  color: #ff9b87;
+}
+
 .allocation-tree {
   position: relative;
   color: var(--muted);
@@ -416,7 +467,8 @@ li + li {
   text-align: center;
 }
 
-.allocation-tree .service-total { grid-column: 1 / -1; }
+.allocation-tree .service-total,
+.allocation-tree .tree-root { grid-column: 1 / -1; }
 .allocation-tree .layer-budget,
 .allocation-tree .partner-share { grid-column: 4 / span 10; }
 .allocation-tree .budget-balance,
@@ -453,6 +505,36 @@ li + li {
 
 .allocation-tree .burn-share strong:last-child {
   color: #ff9b87;
+}
+
+.member-tree {
+  max-width: 38rem;
+  margin-inline: auto;
+}
+
+.member-tree .first-join {
+  position: relative;
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.member-tree .first-join::after {
+  position: absolute;
+  content: "";
+  top: 50%;
+  left: 100%;
+  transform: translateY(-50%);
+  border-block: 0.3rem solid transparent;
+  border-right: 0.5rem solid var(--muted);
+}
+
+.member-tree .later-funding {
+  width: fit-content;
+  max-width: calc(100% - 1.15rem);
+  padding-inline: 0.4rem;
+  border: 1px dashed var(--muted);
+  background: var(--paper);
 }
 
 .phase-timeline {
@@ -697,6 +779,10 @@ details > :last-child {
   }
 
   .map-branches > li > p:first-child {
+    text-align: start;
+  }
+
+  .stake-paths .map-branches > li > p:nth-child(2) {
     text-align: start;
   }
 
