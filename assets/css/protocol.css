@@ -249,6 +249,23 @@ li + li {
   color: var(--ink);
 }
 
+.reading-list {
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+
+.reading-list li {
+  display: grid;
+  grid-template-columns: 10.5em 1fr;
+  align-items: baseline;
+}
+
+.reading-list a {
+  justify-self: start;
+  font-weight: 600;
+}
+
 .protocol-map {
   --branch-step: 0.75rem;
   --branch-gap: 1.25rem;
@@ -737,8 +754,13 @@ details > :last-child {
     font-size: 0.86rem;
   }
 
-  .jump-list {
+  .jump-list,
+  .reading-list li {
     grid-template-columns: 1fr;
+  }
+
+  .reading-list li + li {
+    margin-top: 0.75rem;
   }
 
   .docs-content {
