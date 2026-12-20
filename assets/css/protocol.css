@@ -409,16 +409,11 @@ li + li {
 }
 
 .stake-paths .map-branches {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .stake-paths .map-branches::before {
-  inset-inline: calc((100% - 2 * var(--branch-gap)) / 6);
-}
-
-.stake-paths .map-branches > li > p:nth-child(2) {
-  font-weight: 650;
-  text-align: center;
+  inset-inline: calc((100% - 3 * var(--branch-gap)) / 8);
 }
 
 .reward-flow {
@@ -801,10 +796,6 @@ details > :last-child {
   }
 
   .map-branches > li > p:first-child {
-    text-align: start;
-  }
-
-  .stake-paths .map-branches > li > p:nth-child(2) {
     text-align: start;
   }
 
