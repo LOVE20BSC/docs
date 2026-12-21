@@ -275,17 +275,10 @@ Core 铸造时，预留额度减少多少，当前供应量就增加多少，**�
 
 - **创建提案时，指定执行器**
 
-  轮次结束后，达标[提案](proposal.md)的执行器可以铸造提案激励。行动执行器再按各自的规则分配激励。
+  提案执行器在铸造时指定接收地址，按提案约定分配激励。
 
-  - **[Action · 社群行动框架](../extensions/action/index.md)**
-
-    - [LP 行动](../extensions/action/lp-action.md)
-    - [链群行动](../extensions/action/group-action.md)
-    - [链群服务](../extensions/action/group-service.md)
-    - {: .map-future } [开发新行动](https://love20bsc.github.io/action/developing-an-action.html)
-    {: .map-action-types role="list" }
-
-  - {: .map-future } 社群也可以为其他类型的提案开发执行器。
+  - 社群可以选用[已有的行动执行器](../extensions/action/index.md)。
+  - {: .map-future } 社群也可以[为自己的提案开发执行器](https://love20bsc.github.io/action/developing-an-action.html)。
   {: .map-details role="list" }
 {: .map-branches role="list" }
 
