@@ -32,9 +32,6 @@ section: about
 
 **价值本源于社群，铸币权理应归于社群！**
 
-公平发射原则已移至[《设计原则》](design-principles.md#fair-launch)。
-{: id="fair-launch" .moved-section }
-
 ---
 
 下一篇 → [从铸币权到组织能力](vision.md)
