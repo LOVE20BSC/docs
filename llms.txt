@@ -29,7 +29,7 @@
 - [Group Chat 开发入门](https://love20bsc.github.io/group-chat/) · [部署指南](https://love20bsc.github.io/group-chat/deploy/)
 - [Core 开发规格](https://love20bsc.github.io/core/specs/): 质押、阶段、推举、投票、激励和发射。
 - [Action 开发规格](https://love20bsc.github.io/action/specs/): Proposal Executor 接口、参与、验证和激励分配。
-- [Group Chat 开发规格](https://love20bsc.github.io/group-chat/specs/): 群聊权限、发言、治理规则和四类自治群聊。
+- [Group Chat 开发规格](https://love20bsc.github.io/group-chat/specs/): 群聊权限、发言、治理规则和四类共治群聊。
 - [Core 设计白皮书：让治理参与形成新的社群](https://love20bsc.github.io/core/whitepaper-core.html): 治理设计、激励机制与信任边界。
 - [开发新行动](https://love20bsc.github.io/action/developing-an-action.html)
 - [Core 源码与接口](https://github.com/LOVE20BSC/core/tree/main/src)
